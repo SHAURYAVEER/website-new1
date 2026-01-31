@@ -1,0 +1,1676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashok Crockeries - Trusted Wholesale Crockery Suppliers Since 1958</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --ivory: oklch(0.97 0.01 60);
+            --cream: oklch(0.95 0.01 60);
+            --charcoal: oklch(0.25 0.015 60);
+            --gold: oklch(0.65 0.12 75);
+            --gold-light: oklch(0.65 0.12 75 / 0.1);
+            --gold-lighter: oklch(0.65 0.12 75 / 0.2);
+            --border: oklch(0.88 0.01 60);
+            --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--charcoal);
+            background: var(--ivory);
+        }
+
+        .font-serif {
+            font-family: Georgia, 'Times New Roman', serif;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: oklch(0.97 0.01 60 / 0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 4rem;
+            padding: 0 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+        }
+
+        .logo:hover {
+            opacity: 0.8;
+        }
+
+        .logo-circle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            background: var(--gold-light);
+            transition: all 0.3s ease;
+        }
+
+        .logo:hover .logo-circle {
+            transform: scale(1.05);
+            background: var(--gold-lighter);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-title {
+            font-family: Georgia, serif;
+            font-size: 1rem;
+            font-weight: bold;
+            color: var(--charcoal);
+        }
+
+        .logo-subtitle {
+            font-size: 0.625rem;
+            color: oklch(0.25 0.015 60 / 0.6);
+        }
+
+        nav {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .nav-btn {
+            padding: 0.5rem 1rem;
+            border: none;
+            background: transparent;
+            color: var(--charcoal);
+            cursor: pointer;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .nav-btn:hover {
+            background: var(--gold-light);
+            transform: scale(1.05);
+        }
+
+        .nav-btn.active {
+            background: var(--charcoal);
+            color: var(--ivory);
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.625rem 1.5rem;
+            border: none;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background: var(--charcoal);
+            color: var(--ivory);
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--charcoal);
+            border: 1px solid var(--border);
+        }
+
+        .btn-outline:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-lg {
+            padding: 0.75rem 2rem;
+            font-size: 1rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, var(--ivory), var(--cream), var(--ivory));
+            padding: 4rem 1rem;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url('/assets/generated/hero-crockery-display.jpg') center/cover;
+            opacity: 0.1;
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 48rem;
+            margin: 0 auto;
+            text-align: center;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: var(--gold-light);
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            animation: slideDown 0.6s ease-out;
+            transition: all 0.3s ease;
+        }
+
+        .hero-badge:hover {
+            background: var(--gold-lighter);
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            color: oklch(0.25 0.015 60 / 0.7);
+            margin-bottom: 2rem;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            animation: slideUp 0.6s ease-out;
+        }
+
+        /* Features Section */
+        .features {
+            background: white;
+            padding: 4rem 1rem;
+        }
+
+        .features-grid {
+            display: grid;
+            gap: 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+
+        .feature-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: all 0.5s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-0.5rem);
+        }
+
+        .feature-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 4rem;
+            height: 4rem;
+            border-radius: 50%;
+            background: var(--gold-light);
+            margin-bottom: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover .feature-icon {
+            transform: scale(1.1);
+            background: var(--gold-lighter);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .feature-card h3 {
+            font-family: Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .feature-card:hover h3 {
+            color: var(--gold);
+        }
+
+        .feature-card p {
+            font-size: 0.875rem;
+            color: oklch(0.25 0.015 60 / 0.7);
+        }
+
+        /* Warehouse Section */
+        .warehouse {
+            background: linear-gradient(135deg, var(--cream), var(--ivory));
+            padding: 4rem 1rem;
+        }
+
+        .warehouse-grid {
+            display: grid;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .warehouse-content h2 {
+            font-family: Georgia, serif;
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .warehouse-content p {
+            font-size: 1rem;
+            color: oklch(0.25 0.015 60 / 0.7);
+            margin-bottom: 1.5rem;
+        }
+
+        .warehouse-image {
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            transition: all 0.5s ease;
+        }
+
+        .warehouse-image:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .warehouse-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.7s ease;
+        }
+
+        .warehouse-image:hover img {
+            transform: scale(1.1);
+        }
+
+        /* About Section */
+        .about-header {
+            background: linear-gradient(135deg, var(--ivory), var(--cream), var(--ivory));
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+
+        .about-header h1 {
+            font-family: Georgia, serif;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .about-header p {
+            font-size: 1rem;
+            color: oklch(0.25 0.015 60 / 0.7);
+        }
+
+        .owner-note {
+            background: white;
+            padding: 4rem 1rem;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid oklch(0.65 0.12 75 / 0.2);
+            border-radius: 0.5rem;
+            padding: 3rem 2rem;
+            max-width: 56rem;
+            margin: 0 auto;
+            box-shadow: var(--shadow-lg);
+            transition: all 0.5s ease;
+        }
+
+        .card:hover {
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .owner-avatar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 6rem;
+            height: 6rem;
+            border-radius: 50%;
+            background: var(--gold-light);
+            margin: 0 auto 1.5rem;
+            font-family: Georgia, serif;
+            font-size: 3rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .owner-avatar:hover {
+            transform: scale(1.1);
+            background: var(--gold-lighter);
+        }
+
+        .owner-note h2 {
+            font-family: Georgia, serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            text-align: center;
+        }
+
+        .owner-note .subtitle {
+            text-align: center;
+            font-size: 0.875rem;
+            color: oklch(0.25 0.015 60 / 0.6);
+            margin-bottom: 2rem;
+        }
+
+        .owner-note p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            color: oklch(0.25 0.015 60 / 0.8);
+        }
+
+        .signature {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid var(--charcoal);
+            display: inline-block;
+        }
+
+        .signature p {
+            font-family: Georgia, serif;
+            font-size: 1.25rem;
+            font-style: italic;
+        }
+
+        /* Heritage Section */
+        .heritage {
+            background: linear-gradient(135deg, var(--cream), var(--ivory));
+            padding: 4rem 1rem;
+        }
+
+        .heritage h2 {
+            font-family: Georgia, serif;
+            font-size: 2rem;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .heritage-grid {
+            display: grid;
+            gap: 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            max-width: 64rem;
+            margin: 0 auto;
+        }
+
+        .heritage-card {
+            background: white;
+            border: 1px solid oklch(0.65 0.12 75 / 0.2);
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            transition: all 0.5s ease;
+        }
+
+        .heritage-card:hover {
+            transform: translateY(-0.5rem);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .heritage-card h3 {
+            font-family: Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            transition: color 0.3s ease;
+        }
+
+        .heritage-card:hover h3 {
+            color: var(--gold);
+        }
+
+        .heritage-card p {
+            font-size: 0.875rem;
+            color: oklch(0.25 0.015 60 / 0.7);
+        }
+
+        /* Contact Section */
+        .contact {
+            background: white;
+            padding: 4rem 1rem;
+        }
+
+        .contact h2 {
+            font-family: Georgia, serif;
+            font-size: 2rem;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .contact-card {
+            max-width: 48rem;
+            margin: 0 auto;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.5rem 0;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            transform: translateX(0.5rem);
+        }
+
+        .contact-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 3rem;
+            height: 3rem;
+            border-radius: 50%;
+            background: var(--gold-light);
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover .contact-icon {
+            transform: scale(1.1);
+            background: var(--gold-lighter);
+        }
+
+        .contact-info h3 {
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-info p {
+            color: oklch(0.25 0.015 60 / 0.7);
+            font-size: 0.875rem;
+        }
+
+        .separator {
+            height: 1px;
+            background: oklch(0.65 0.12 75 / 0.2);
+        }
+
+        /* Marketplace Section */
+        .marketplace-header {
+            background: linear-gradient(135deg, var(--ivory), var(--cream), var(--ivory));
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+
+        .marketplace-header h1 {
+            font-family: Georgia, serif;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .marketplace-header p {
+            font-size: 1rem;
+            color: oklch(0.25 0.015 60 / 0.7);
+        }
+
+        .filters {
+            background: white;
+            border-bottom: 1px solid var(--border);
+            padding: 1.5rem 1rem;
+        }
+
+        .filters-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .filter-group {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .filter-label {
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        select {
+            padding: 0.5rem 2rem 0.5rem 0.75rem;
+            border: 1px solid var(--border);
+            border-radius: 0.375rem;
+            background: white;
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        select:hover {
+            border-color: var(--gold);
+        }
+
+        .products {
+            background: linear-gradient(135deg, var(--cream), var(--ivory));
+            padding: 3rem 1rem;
+        }
+
+        .products-grid {
+            display: grid;
+            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        }
+
+        .product-card {
+            background: white;
+            border: 1px solid oklch(0.65 0.12 75 / 0.2);
+            border-radius: 0.5rem;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.5s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-0.5rem);
+            box-shadow: 0 25px 50px -12px oklch(0.65 0.12 75 / 0.2);
+        }
+
+        .product-image {
+            aspect-ratio: 1;
+            overflow: hidden;
+            background: white;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            -o-object-fit: cover;
+            object-fit: cover;
+            transition: all 0.7s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+            filter: brightness(1.05);
+        }
+
+        .product-info {
+            padding: 1rem;
+        }
+
+        .product-name {
+            font-family: Georgia, serif;
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            transition: color 0.3s ease;
+        }
+
+        .product-card:hover .product-name {
+            color: var(--gold);
+        }
+
+        .product-category {
+            font-size: 0.875rem;
+            color: oklch(0.25 0.015 60 / 0.6);
+            margin-bottom: 0.5rem;
+        }
+
+        .product-price {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--gold);
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover .product-price {
+            transform: scale(1.05);
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            background: oklch(0 0 0 / 0.5);
+            backdrop-filter: blur(4px);
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 0.5rem;
+            max-width: 64rem;
+            max-height: 90vh;
+            overflow-y: auto;
+            animation: slideUp 0.3s ease;
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            background: white;
+            z-index: 10;
+        }
+
+        .modal-close {
+            width: 2rem;
+            height: 2rem;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-size: 1.5rem;
+            color: var(--charcoal);
+            transition: all 0.3s ease;
+        }
+
+        .modal-close:hover {
+            transform: scale(1.1);
+            color: var(--gold);
+        }
+
+        .modal-body {
+            padding: 2rem 1.5rem;
+        }
+
+        .product-detail-grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .product-images {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .main-image {
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            transition: all 0.5s ease;
+        }
+
+        .main-image:hover {
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .main-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.7s ease;
+        }
+
+        .main-image:hover img {
+            transform: scale(1.1);
+        }
+
+        .product-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .product-details h1 {
+            font-family: Georgia, serif;
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-details .price {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--gold);
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            transition: all 0.3s ease;
+        }
+
+        .detail-item:hover {
+            transform: translateX(0.5rem);
+        }
+
+        .detail-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            background: var(--gold-light);
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
+
+        .detail-item:hover .detail-icon {
+            transform: scale(1.1);
+            background: var(--gold-lighter);
+        }
+
+        .detail-info h4 {
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .detail-info p {
+            font-size: 0.875rem;
+            color: oklch(0.25 0.015 60 / 0.7);
+        }
+
+        .cta-card {
+            background: oklch(0.97 0.01 60 / 0.5);
+            border: 1px solid oklch(0.65 0.12 75 / 0.2);
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            transition: all 0.5s ease;
+        }
+
+        .cta-card:hover {
+            box-shadow: var(--shadow-lg);
+        }
+
+        .cta-card h3 {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .cta-card p {
+            font-size: 0.875rem;
+            color: oklch(0.25 0.015 60 / 0.7);
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--charcoal);
+            color: var(--ivory);
+            padding: 2rem 1rem;
+            border-top: 1px solid oklch(0.65 0.12 75 / 0.2);
+        }
+
+        .footer-content {
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            color: oklch(0.97 0.01 60 / 0.8);
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+            filter: brightness(1.1);
+        }
+
+        .heart-icon {
+            color: var(--gold);
+            transition: all 0.3s ease;
+        }
+
+        .heart-icon:hover {
+            transform: scale(1.1);
+        }
+
+        .footer-tagline {
+            font-size: 0.75rem;
+            color: oklch(0.97 0.01 60 / 0.6);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive Design */
+        @media (min-width: 640px) {
+            .header-content {
+                height: 5rem;
+            }
+
+            .logo-circle {
+                width: 3rem;
+                height: 3rem;
+            }
+
+            .logo-title {
+                font-size: 1.25rem;
+            }
+
+            .logo-subtitle {
+                font-size: 0.75rem;
+            }
+
+            .hero {
+                padding: 5rem 1rem;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .warehouse-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .product-detail-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .hero h1 {
+                font-size: 3.75rem;
+            }
+        }
+
+        /* Loading State */
+        .loading {
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+
+        .loading p {
+            font-size: 1.125rem;
+            color: oklch(0.25 0.015 60 / 0.7);
+        }
+
+        /* Empty State */
+        .empty-state {
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+
+        .empty-state h3 {
+            font-family: Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .empty-state p {
+            font-size: 0.875rem;
+            color: oklch(0.25 0.015 60 / 0.6);
+        }
+
+        /* Icon Styles */
+        .icon {
+            width: 1.5rem;
+            height: 1.5rem;
+            stroke: currentColor;
+            stroke-width: 2;
+            fill: none;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .icon-lg {
+            width: 2rem;
+            height: 2rem;
+        }
+    </style>
+    <script async="" defer="" src="https://cdn.caffeine.ai/scripts/draft-script.js"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo" onclick="scrollToSection('home')">
+                    <div class="logo-circle">
+                        <div id="imageContainer">
+                            <div class="logo-circle">
+                                <img src="logo.png" alt="Logo">
+                            </div>
+
+                            <style>
+                                .logo-circle {
+                                    width: 150px;
+                                    height: 150px;
+                                    border-radius: 50%;
+                                    overflow: hidden;
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: center;
+                                    border: 3px solid #333;
+                                    background: white;
+                                }
+
+                                .logo-circle img {
+                                    width: 100%;
+                                    height: 100%;
+                                    object-fit: contain;
+                                    /* Keeps full image visible */
+                                    /* OR */
+                                    /* object-fit: cover; /* Fills circle completely, may crop */
+                                }
+                            </style>
+                        </div>
+                    </div>
+                    <nav>
+                        <button class="nav-btn" onclick="scrollToSection('home')">Home</button>
+                        <button class="nav-btn" onclick="scrollToSection('about')">About</button>
+                        <button class="nav-btn" onclick="scrollToSection('marketplace')">Shop</button>
+                    </nav>
+                </div>
+            </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <!-- Hero -->
+        <div class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">Established 1958</div>
+                    <h1>Trusted Wholesale Crockery Suppliers Since 1958</h1>
+                    <p>Over 65 years of excellence in providing premium crockery to businesses across India. Quality,
+                        reliability, and tradition in every piece.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-lg" onclick="scrollToSection('marketplace')">
+                            Explore Our Collection
+                            <svg class="icon" style="margin-left: 0.5rem;" viewBox="0 0 24 24">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
+                        <button class="btn btn-outline btn-lg" onclick="scrollToSection('about')">Learn Our
+                            Story</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="features">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg class="icon icon-lg" style="color: var(--gold);" viewBox="0 0 24 24">
+                                <circle cx="12" cy="8" r="7"></circle>
+                                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                            </svg>
+                        </div>
+                        <h3>65+ Years of Excellence</h3>
+                        <p>Trusted by businesses across India since 1958, delivering quality and reliability.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg class="icon icon-lg" style="color: var(--gold);" viewBox="0 0 24 24">
+                                <rect x="1" y="3" width="15" height="13"></rect>
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                            </svg>
+                        </div>
+                        <h3>Pan-India Shipping</h3>
+                        <p>We deliver premium crockery and kitchen appliences to every corner of India with care and
+                            efficiency.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg class="icon icon-lg" style="color: var(--gold);" viewBox="0 0 24 24">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Quality Assured</h3>
+                        <p>Every piece is carefully selected to meet the highest standards of quality.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Warehouse -->
+        <div class="warehouse">
+            <div class="container">
+                <div class="warehouse-grid">
+                    <div class="warehouse-content">
+                        <h2>Your Trusted Partner in Crockery</h2>
+                        <p>Based in Bengaluru, we've been serving the wholesale crockery market for over six decades.
+                            Our extensive collection includes everything from elegant dinner sets to decorative pieces,
+                            all sourced from renowned manufacturers.</p>
+                        <button class="btn btn-primary" onclick="scrollToSection('marketplace')">View Our
+                            Products</button>
+                    </div>
+                    <div class="warehouse-image">
+                        <img src="/assets/generated/warehouse-interior.jpg" alt="Ashok Crockeries Warehouse">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <!-- About Header -->
+        <div class="about-header">
+            <div class="container">
+                <h1>About Ashok Crockeries</h1>
+                <p>A legacy of trust, quality, and service spanning over six decades</p>
+            </div>
+        </div>
+
+        <!-- Owner's Note -->
+        <div class="owner-note">
+            <div class="container">
+                <div class="card">
+                    <div class="owner-avatar">A</div>
+                    <h2>A Note from the Owner</h2>
+                    <p class="subtitle">Proprietor, Ashok Crockeries</p>
+                    <p>Since 1958, Ashok Crockeries has been a cornerstone of the wholesale crockery industry in
+                        Bengaluru. What started as a small family business has grown into a trusted name across India,
+                        serving countless businesses with dedication and integrity.</p>
+                    <p>Our commitment has always been simple: provide the finest quality crockery at fair prices, backed
+                        by service that builds lasting relationships. Every piece in our collection is carefully
+                        selected to meet the exacting standards our customers have come to expect.</p>
+                    <p>As we continue this journey, we remain grateful for the trust placed in us by our customers. We
+                        look forward to serving you and being part of your success story.</p>
+                    <div style="text-align: center; margin-top: 2rem;">
+                        <div class="signature">
+                            <p>With warm regards</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Heritage -->
+        <div class="heritage">
+            <div class="container">
+                <h2>Our Heritage &amp; Values</h2>
+                <div class="heritage-grid">
+                    <div class="heritage-card">
+                        <h3>Our Heritage</h3>
+                        <p>Established in 1958 in the heart of Bengaluru, Ashok Crockeries has been serving the
+                            wholesale market for over 65 years. Our deep roots in the industry give us unparalleled
+                            expertise and connections with the finest manufacturers.</p>
+                    </div>
+                    <div class="heritage-card">
+                        <h3>Our Values</h3>
+                        <p>Trust, quality, and reliability form the foundation of everything we do. We believe in
+                            building long-term relationships with our customers through consistent excellence and
+                            personalized service.</p>
+                    </div>
+                    <div class="heritage-card">
+                        <h3>Our Reach</h3>
+                        <p>From our base in Bengaluru, we ship premium crockery to businesses across India. Our
+                            efficient logistics network ensures your orders arrive safely and on time, no matter where
+                            you are.</p>
+                    </div>
+                    <div class="heritage-card">
+                        <h3>Our Promise</h3>
+                        <p>Every piece we offer meets our rigorous quality standards. We stand behind our products and
+                            are committed to your complete satisfaction with every purchase.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="contact">
+            <div class="container">
+                <h2>Get in Touch</h2>
+                <div class="card contact-card">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg class="icon" style="color: var(--gold);" viewBox="0 0 24 24">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Location</h3>
+                            <p>Bengaluru, Karnataka, India</p>
+                        </div>
+                    </div>
+                    <div class="separator"></div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg class="icon" style="color: var(--gold);" viewBox="0 0 24 24">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Sales Inquiries</h3>
+                            <p>+91 XXXX XXXXXX</p>
+                            <p style="font-size: 0.75rem;">Monday - Saturday, 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="separator"></div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg class="icon" style="color: var(--gold);" viewBox="0 0 24 24">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="contact-info">
+                            <h3>Email</h3>
+                            <p>contact@ashokcrockeries.com</p>
+                            <p style="font-size: 0.75rem;">We'll respond within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketplace Section -->
+    <section id="marketplace">
+        <!-- Marketplace Header -->
+        <div class="marketplace-header">
+            <div class="container">
+                <h1>Our Marketplace</h1>
+                <p>Explore our extensive collection of premium crockery for your business</p>
+            </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <div class="container">
+                <div class="filters-content">
+                    <div class="filter-group">
+                        <span class="filter-label">Filter by:</span>
+                        <select id="categoryFilter" onchange="filterProducts()">
+                            <option value="all">All Categories</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <span class="filter-label">Sort by:</span>
+                        <select id="sortFilter" onchange="filterProducts()">
+                            <option value="default">Default</option>
+                            <option value="name">Name</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products -->
+        <div class="products">
+            <div class="container">
+                <div id="productsContainer" class="products-grid">
+                    <div class="loading">
+                        <p>Loading products...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 style="font-family: Georgia, serif; font-size: 1.25rem; font-weight: bold;">Product Details</h2>
+                <button class="modal-close" onclick="closeModal()">×</button>
+            </div>
+            <div class="modal-body">
+                <div id="modalContent" class="product-detail-grid"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <span>© 2025. Built with</span>
+                    <span class="heart-icon">♥</span>
+                    <span>by</span>
+                    <a href="https://caffeine.ai" target="_blank" rel="noopener noreferrer">Shaurya Veer</a>
+                </div>
+                <p class="footer-tagline">Ashok Crockeries - Trusted Wholesale Crockery Suppliers Since 1958</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Sample product data
+        const products = [
+            {
+                id: '1',
+                name: 'Ceramic Bowls',
+                category: 'Bowls',
+                price: 2500,
+                description: 'Premium ceramic bowls perfect for serving soups, salads, and desserts. Durable and elegant design suitable for both casual and formal dining.',
+                dimensions: '15cm diameter x 7cm height',
+                productType: 'Serving Bowl',
+                manufacturer: 'Premium Ceramics Ltd.',
+                origin: 'Jaipur, India',
+                image: '/assets/generated/ceramic-bowls.jpg'
+            },
+            {
+                id: '2',
+                name: 'Coffee Mugs',
+                category: 'Mugs',
+                price: 1800,
+                description: 'Classic coffee mugs with comfortable handles and heat-resistant design. Perfect for cafes, restaurants, and office spaces.',
+                dimensions: '10cm height x 8cm diameter',
+                productType: 'Beverage Mug',
+                manufacturer: 'Royal Porcelain Co.',
+                origin: 'Bengaluru, India',
+                image: '/assets/generated/coffee-mugs.jpg'
+            },
+            {
+                id: '3',
+                name: 'Decorative Vase',
+                category: 'Decor',
+                price: 4500,
+                description: 'Elegant decorative vase with intricate patterns. Adds a touch of sophistication to any space, perfect for hotels and restaurants.',
+                dimensions: '30cm height x 15cm diameter',
+                productType: 'Decorative Item',
+                manufacturer: 'Artisan Crafts India',
+                origin: 'Khurja, India',
+                image: '/assets/generated/decorative-vase.jpg'
+            },
+            {
+                id: '4',
+                name: 'Dinner Plates',
+                category: 'Plates',
+                price: 3200,
+                description: 'High-quality dinner plates with smooth finish and chip-resistant edges. Ideal for restaurants and catering services.',
+                dimensions: '27cm diameter',
+                productType: 'Dinner Plate',
+                manufacturer: 'Classic Tableware',
+                origin: 'Mumbai, India',
+                image: '/assets/generated/dinner-plates.jpg'
+            },
+            {
+                id: '5',
+                name: 'Serving Platter',
+                category: 'Platters',
+                price: 3800,
+                description: 'Large serving platter perfect for presenting appetizers, main courses, or desserts. Elegant design suitable for formal occasions.',
+                dimensions: '35cm x 25cm',
+                productType: 'Serving Platter',
+                manufacturer: 'Elite Serveware',
+                origin: 'Delhi, India',
+                image: '/assets/generated/serving-platter.jpg'
+            },
+            {
+                id: '6',
+                name: 'Tea Set',
+                category: 'Sets',
+                price: 5500,
+                description: 'Complete tea set including teapot, cups, and saucers. Perfect for hotels, cafes, and fine dining establishments.',
+                dimensions: 'Teapot: 20cm height, Cups: 8cm height',
+                productType: 'Tea Service Set',
+                manufacturer: 'Heritage Porcelain',
+                origin: 'Kolkata, India',
+                image: '/assets/generated/tea-set.jpg'
+            }
+        ];
+
+        const categories = [
+            { name: 'Bowls', description: 'Various types of bowls' },
+            { name: 'Mugs', description: 'Coffee and tea mugs' },
+            { name: 'Decor', description: 'Decorative items' },
+            { name: 'Plates', description: 'Dinner and serving plates' },
+            { name: 'Platters', description: 'Serving platters' },
+            { name: 'Sets', description: 'Complete dining sets' }
+        ];
+
+        let currentProducts = [...products];
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function () {
+            populateCategories();
+            displayProducts(currentProducts);
+        });
+
+        // Populate category filter
+        function populateCategories() {
+            const categoryFilter = document.getElementById('categoryFilter');
+            categories.forEach(cat => {
+                const option = document.createElement('option');
+                option.value = cat.name;
+                option.textContent = cat.name;
+                categoryFilter.appendChild(option);
+            });
+        }
+
+        // Filter and sort products
+        function filterProducts() {
+            const categoryFilter = document.getElementById('categoryFilter').value;
+            const sortFilter = document.getElementById('sortFilter').value;
+
+            let filtered = [...products];
+
+            // Filter by category
+            if (categoryFilter !== 'all') {
+                filtered = filtered.filter(p => p.category === categoryFilter);
+            }
+
+            // Sort
+            if (sortFilter === 'name') {
+                filtered.sort((a, b) => a.name.localeCompare(b.name));
+            } else if (sortFilter === 'price-asc') {
+                filtered.sort((a, b) => a.price - b.price);
+            } else if (sortFilter === 'price-desc') {
+                filtered.sort((a, b) => b.price - a.price);
+            }
+
+            currentProducts = filtered;
+            displayProducts(filtered);
+        }
+
+        // Display products
+        function displayProducts(productsToDisplay) {
+            const container = document.getElementById('productsContainer');
+
+            if (productsToDisplay.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <svg class="icon icon-lg" style="width: 4rem; height: 4rem; color: oklch(0.25 0.015 60 / 0.3); margin: 0 auto 1rem;" viewBox="0 0 24 24">
+                            <line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line>
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                        <h3>No Products Found</h3>
+                        <p>Try adjusting your filters to see more products</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = productsToDisplay.map(product => `
+                <div class="product-card" onclick="openProductModal('${product.id}')">
+                    <div class="product-image">
+                        <img src="${product.image}" alt="${product.name}">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">${product.name}</h3>
+                        <p class="product-category">${product.category}</p>
+                        <p class="product-price">₹${product.price.toLocaleString('en-IN')}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Open product modal
+        function openProductModal(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            const modalContent = document.getElementById('modalContent');
+            modalContent.innerHTML = `
+                <div class="product-images">
+                    <div class="main-image">
+                        <img src="${product.image}" alt="${product.name}">
+                    </div>
+                </div>
+                <div class="product-details">
+                    <div>
+                        <p style="font-size: 0.875rem; font-weight: 500; color: var(--gold); margin-bottom: 0.5rem;">${product.category}</p>
+                        <h1>${product.name}</h1>
+                        <p class="price">₹${product.price.toLocaleString('en-IN')}</p>
+                    </div>
+                    <div class="separator"></div>
+                    <div>
+                        <h2 style="font-family: Georgia, serif; font-size: 1.25rem; font-weight: 600; margin-bottom: 0.75rem;">Description</h2>
+                        <p style="font-size: 0.875rem; line-height: 1.8; color: oklch(0.25 0.015 60 / 0.7);">${product.description}</p>
+                    </div>
+                    <div class="separator"></div>
+                    <div>
+                        <h2 style="font-family: Georgia, serif; font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem;">Product Details</h2>
+                        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg class="icon" style="color: var(--gold);" viewBox="0 0 24 24">
+                                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                    </svg>
+                                </div>
+                                <div class="detail-info">
+                                    <h4>Dimensions</h4>
+                                    <p>${product.dimensions}</p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg class="icon" style="color: var(--gold);" viewBox="0 0 24 24">
+                                        <line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line>
+                                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                    </svg>
+                                </div>
+                                <div class="detail-info">
+                                    <h4>Product Type</h4>
+                                    <p>${product.productType}</p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg class="icon" style="color: var(--gold);" viewBox="0 0 24 24">
+                                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                                    </svg>
+                                </div>
+                                <div class="detail-info">
+                                    <h4>Manufacturer</h4>
+                                    <p>${product.manufacturer}</p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg class="icon" style="color: var(--gold);" viewBox="0 0 24 24">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div class="detail-info">
+                                    <h4>Place of Origin</h4>
+                                    <p>${product.origin}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cta-card">
+                        <h3>Interested in this product?</h3>
+                        <p>Contact us for bulk orders, pricing, and availability.</p>
+                        <button class="btn btn-primary" style="width: 100%;">Contact Sales</button>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('productModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Close modal
+        function closeModal() {
+            document.getElementById('productModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal on outside click
+        document.getElementById('productModal').addEventListener('click', function (e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Smooth scroll to section
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Update active nav button on scroll
+        window.addEventListener('scroll', function () {
+            const sections = ['home', 'about', 'marketplace'];
+            const navButtons = document.querySelectorAll('.nav-btn');
+
+            let currentSection = 'home';
+
+            sections.forEach(sectionId => {
+                const section = document.getElementById(sectionId);
+                if (section) {
+                    const rect = section.getBoundingClientRect();
+                    if (rect.top <= 100 && rect.bottom >= 100) {
+                        currentSection = sectionId;
+                    }
+                }
+            });
+
+            navButtons.forEach((btn, index) => {
+                if (sections[index] === currentSection) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>
